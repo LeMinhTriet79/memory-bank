@@ -1,0 +1,11 @@
+{
+  "name": "memory-bank",
+  "displayName": "Memory Bank & Session Handoff",
+  "version": "1.0.0",
+  "description": "Automatic project memory bank (.memory/) and session handoff system with /mem-init, /mem-handoff, /mem-resume, and /mem-review.",
+  "suggestedPrompts": [
+    "/mem-init Khởi tạo bộ nhớ dự án cho workspace hiện tại",
+    "/mem-resume Tiếp tục công việc từ phiên trước",
+    "/mem-review Đối chiếu và đồng bộ .memory/ với code thực tế"
+  ]
+}
